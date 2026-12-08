@@ -1,0 +1,6 @@
+{
+  "name": "HOMEHELP Admin Portal",
+  "description": "Centralized operations, live partner tracking, KYC verification, booking lifecycle, and financial control portal for HOMEHELP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
